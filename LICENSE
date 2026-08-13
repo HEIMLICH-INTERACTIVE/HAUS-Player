@@ -1,24 +1,89 @@
-This is free and unencumbered software released into the public domain.
+HAUS PLAYER PROPRIETARY DISTRIBUTION LICENSE
+Version 1.0 — August 13, 2026
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+Copyright (c) 2026 HEIMLICH TECHNIK. All rights reserved.
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+This repository is the official binary distribution channel for HAUS Player.
+The source code for HAUS Player is not licensed or distributed through this
+repository.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+1. Limited Permission
 
-For more information, please refer to <https://unlicense.org>
+Subject to compliance with this License and any separate terms presented by
+HEIMLICH TECHNIK, you may download, install, and run an unmodified official
+binary release of HAUS Player for your own personal or internal business use.
+You may make one backup copy solely for disaster recovery.
+
+No ownership interest or other right is transferred. All rights not expressly
+granted are reserved by HEIMLICH TECHNIK and its licensors.
+
+2. Restrictions
+
+Unless HEIMLICH TECHNIK gives you prior written permission, you must not:
+
+(a) modify, adapt, translate, patch, alter, or create derivative works from
+    HAUS Player, its installers, update packages, resources, or documentation;
+
+(b) reverse engineer, decompile, disassemble, decrypt, bypass, or attempt to
+    derive source code, internal logic, credentials, license checks, access
+    controls, or security mechanisms, except only to the limited extent such
+    restriction is prohibited by applicable law;
+
+(c) copy, reproduce, publish, upload, mirror, distribute, redistribute, share,
+    transmit, or otherwise make HAUS Player or any release asset available to
+    another person or service;
+
+(d) sell, resell, rent, lease, sublicense, assign, monetize, commercially host,
+    bundle, or charge for access to HAUS Player or any part of it;
+
+(e) remove, obscure, or alter copyright, trademark, attribution, license, or
+    proprietary notices; or
+
+(f) use the HEIMLICH, HAUS, HAUS Player names, logos, trade dress, or other
+    brand assets in a way that suggests endorsement, ownership, or affiliation.
+
+3. Official Distribution
+
+Authentic releases are distributed only through channels designated by
+HEIMLICH TECHNIK. Links to an official release page may be shared, but the
+release files themselves may not be copied or redistributed.
+
+Updates, prereleases, and prior versions are each governed by the license terms
+supplied with that version. HEIMLICH TECHNIK may discontinue distribution or
+support of any version at any time.
+
+4. Third-Party Components
+
+HAUS Player may include third-party components governed by their own licenses.
+Those licenses apply only to the respective third-party components and do not
+grant rights to HAUS Player as a whole.
+
+5. Termination
+
+This License terminates automatically if you breach any term. Upon termination,
+you must stop using HAUS Player and permanently delete all copies in your
+possession or control.
+
+6. No Warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, HAUS PLAYER IS PROVIDED "AS IS" AND
+"AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+NON-INFRINGEMENT.
+
+7. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, HEIMLICH TECHNIK AND ITS LICENSORS
+WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR
+PUNITIVE DAMAGES, OR FOR LOSS OF DATA, PROFITS, REVENUE, BUSINESS, OR
+GOODWILL, ARISING FROM OR RELATED TO HAUS PLAYER OR THIS LICENSE.
+
+8. Separate Agreement
+
+A written commercial, enterprise, evaluation, partner, or reseller agreement
+signed or otherwise expressly accepted by HEIMLICH TECHNIK may grant additional
+rights. If that agreement conflicts with this License, the separate agreement
+controls for its stated scope.
+
+For licensing inquiries, contact HEIMLICH TECHNIK through its official GitHub
+organization: https://github.com/HEIMLICH-TECHNIK
