@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/download.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/download-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/download-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/download-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/sitemap.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/sitemap-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/sitemap-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/sitemap-en.html"/>
+  </url>
+</urlset>
