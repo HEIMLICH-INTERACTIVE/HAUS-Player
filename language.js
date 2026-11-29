@@ -1,4 +1,5 @@
-const languageLinks = document.querySelectorAll('.languages a');
+const languagePicker = document.querySelector('.languages');
+const languageLinks = languagePicker.querySelectorAll('a');
 
 function syncLanguageLinks() {
     const section = document.getElementById(location.hash.slice(1));
@@ -11,3 +12,21 @@ function syncLanguageLinks() {
 
 syncLanguageLinks();
 window.addEventListener('hashchange', syncLanguageLinks);
+
+document.addEventListener('click', (event) => {
+    if (languagePicker.open && !languagePicker.contains(event.target)) {
+        languagePicker.open = false;
+    }
+});
+
+languagePicker.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && languagePicker.open) {
+        event.preventDefault();
+        languagePicker.open = false;
+        languagePicker.querySelector('summary').focus();
+    }
+});
+
+for (const link of languageLinks) {
+    link.addEventListener('click', () => { languagePicker.open = false; });
+}

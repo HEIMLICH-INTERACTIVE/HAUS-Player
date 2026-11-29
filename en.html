@@ -10,8 +10,8 @@
   <link rel="icon" href="assets/haus-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-  <link rel="stylesheet" href="style.css?v=6">
-  <script src="language.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="language.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -26,10 +26,20 @@
         <a href="download-en.html">Download</a>
         <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
       </nav>
-      <nav class="languages" aria-label="Language">
-        <a lang="ko" hreflang="ko" aria-label="한국어" href="./"><span class="language-long">한국어</span><span class="language-short">KO</span></a>
-        <span lang="en" aria-current="true"><span class="language-long">English</span><span class="language-short">EN</span></span>
-      </nav>
+      <details class="languages">
+        <summary aria-label="Choose language" title="Choose language">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <ellipse cx="12" cy="12" rx="4" ry="9"/>
+            <path d="M3 12h18"/>
+          </svg>
+          <svg class="language-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.25 3.5 3.5 3.5-3.5"/></svg>
+        </summary>
+        <ul class="language-options" aria-label="Choose language">
+          <li><a lang="ko" hreflang="ko" href="./"><span>한국어</span></a></li>
+          <li><a lang="en" hreflang="en" href="en.html" aria-current="true"><span>English</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
+        </ul>
+      </details>
     </div>
   </header>
   <main id="content" class="wrap layout">
