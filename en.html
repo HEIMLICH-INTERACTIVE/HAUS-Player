@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn the HAUS Player viewer toolbar, pixel analysis, and frame guides.">
+  <title>Viewer guide · HAUS Player</title>
+  <link rel="alternate" hreflang="ko" href="./">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="icon" href="assets/haus-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="language.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="en.html" aria-label="HAUS Player · Documentation">
+        <img src="assets/haus-wordmark.svg" width="404" height="63" alt="HAUS Player">
+      </a>
+      <div class="header-actions">
+        <a class="download" href="https://github.com/HEIMLICH-TECHNIK/HMLH-HAUS-Player/releases">Downloads<span aria-hidden="true"> ↗</span></a>
+        <nav class="languages" aria-label="Language">
+          <a lang="ko" hreflang="ko" href="./">한국어</a>
+          <span lang="en" aria-current="page">English</span>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="content" class="wrap layout">
+    <div class="intro">
+      <p class="context">Documentation</p>
+      <h1>Viewer guide</h1>
+      <p class="intro-copy">Fit your footage, inspect individual pixels, and use frame guides in the HAUS Player viewer.</p>
+    </div>
+    <nav class="contents" aria-label="On this page">
+      <p>On this page</p>
+      <ul>
+        <li><a href="#start">Quick start</a></li>
+        <li><a href="#view">View scale</a></li>
+        <li><a href="#layers">Pixels and layers</a></li>
+        <li><a href="#guides">Frame guides</a></li>
+        <li><a href="#analysis">Analysis and display</a></li>
+      </ul>
+    </nav>
+    <article>
+      <figure class="toolbar">
+        <figcaption>
+          <strong>Viewer toolbar</strong>
+          <span>Select an icon to jump to the tool’s description.</span>
+        </figcaption>
+        <div class="toolbar-groups">
+          <div class="tool-group" role="group" aria-label="View scale">
+            <a href="#tool-fit" aria-label="Fit" title="Fit"><img src="assets/icons/fit.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-one-to-one" aria-label="1:1" title="1:1"><img src="assets/icons/one-to-one.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-interpolation" aria-label="Smooth image interpolation" title="Smooth image interpolation"><img src="assets/icons/interpolation.svg" alt="" width="22" height="22"></a>
+          </div>
+          <div class="tool-group" role="group" aria-label="Pixels and layers">
+            <a href="#tool-checker" aria-label="Checkerboard transparency" title="Checkerboard transparency"><img src="assets/icons/checker.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-grid" aria-label="Pixel grid" title="Pixel grid"><img src="assets/icons/grid.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-layer-sheet" aria-label="Layer Contact Sheet" title="Layer Contact Sheet"><img src="assets/icons/layer-sheet.svg" alt="" width="22" height="22"></a>
+          </div>
+          <div class="tool-group" role="group" aria-label="Frame guides">
+            <a href="#tool-image-boundary" aria-label="Image boundary" title="Image boundary"><img src="assets/icons/image-boundary.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-center-marker" aria-label="Center marker" title="Center marker"><img src="assets/icons/center-marker.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-safe-area" aria-label="Action/title safe guides" title="Action/title safe guides"><img src="assets/icons/safe-area.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-frame-mask" aria-label="16:9 frame mask" title="16:9 frame mask"><img src="assets/icons/frame-mask.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-roi" aria-label="ROI" title="ROI"><img src="assets/icons/roi.svg" alt="" width="22" height="22"></a>
+          </div>
+          <div class="tool-group" role="group" aria-label="Analysis and display">
+            <a href="#tool-pixel-picker" aria-label="Pixel analysis" title="Pixel analysis"><img src="assets/icons/pixel-picker.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-fullscreen" aria-label="Full-screen viewer" title="Full-screen viewer"><img src="assets/icons/fullscreen.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-pixel-info" aria-label="Pixel information bar" title="Pixel information bar"><img src="assets/icons/pixel-info.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-panel-right" aria-label="Inspector" title="Inspector"><img src="assets/icons/panel-right.svg" alt="" width="22" height="22"></a>
+          </div>
+        </div>
+      </figure>
+
+      <section id="start" aria-labelledby="start-title">
+        <h2 id="start-title">Quick start</h2>
+        <ol class="steps">
+          <li>Open an image, sequence, or clip in the viewer’s <strong>A</strong> slot.</li>
+          <li>Press <kbd>H</kbd> to fit the image or <kbd>1</kbd> to view at native pixel size.</li>
+          <li>Enable the tool you need for frame guides or pixel analysis.</li>
+        </ol>
+      </section>
+
+      <section id="view" aria-labelledby="view-title">
+        <h2 id="view-title">View scale</h2>
+        <dl>
+          <div class="tool" id="tool-fit">
+            <dt><img src="assets/icons/fit.svg" alt="" width="22" height="22"><span>Fit <kbd>H</kbd></span></dt>
+            <dd>Scale the image to fit inside the viewer.</dd>
+          </div>
+          <div class="tool" id="tool-one-to-one">
+            <dt><img src="assets/icons/one-to-one.svg" alt="" width="22" height="22"><span>1:1 <kbd>1</kbd></span></dt>
+            <dd>Display the source at its native pixel size.</dd>
+          </div>
+          <div class="tool" id="tool-interpolation">
+            <dt><img src="assets/icons/interpolation.svg" alt="" width="22" height="22"><span>Smooth image interpolation</span></dt>
+            <dd>Smooth the image when scaling. Turn this off to inspect distinct pixel edges.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="layers" aria-labelledby="layers-title">
+        <h2 id="layers-title">Pixels and layers</h2>
+        <dl>
+          <div class="tool" id="tool-checker">
+            <dt><img src="assets/icons/checker.svg" alt="" width="22" height="22"><span>Checkerboard transparency</span></dt>
+            <dd>Show a checkerboard behind transparent areas to inspect alpha.</dd>
+          </div>
+          <div class="tool" id="tool-grid">
+            <dt><img src="assets/icons/grid.svg" alt="" width="22" height="22"><span>Pixel grid</span></dt>
+            <dd>Show the boundaries between pixels when inspecting a zoomed-in image.</dd>
+          </div>
+          <div class="tool" id="tool-layer-sheet">
+            <dt><img src="assets/icons/layer-sheet.svg" alt="" width="22" height="22"><span>Layer Contact Sheet</span></dt>
+            <dd>Tile the AOVs for the current frame of a multilayer source. Select a tile to open the corresponding pass.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="guides" aria-labelledby="guides-title">
+        <h2 id="guides-title">Frame guides</h2>
+        <dl>
+          <div class="tool" id="tool-image-boundary">
+            <dt><img src="assets/icons/image-boundary.svg" alt="" width="22" height="22"><span>Image boundary</span></dt>
+            <dd>Draw a one-pixel outline just outside the image to separate dark edges from the viewer background.</dd>
+          </div>
+          <div class="tool" id="tool-center-marker">
+            <dt><img src="assets/icons/center-marker.svg" alt="" width="22" height="22"><span>Center marker</span></dt>
+            <dd>Mark the center of the image.</dd>
+          </div>
+          <div class="tool" id="tool-safe-area">
+            <dt><img src="assets/icons/safe-area.svg" alt="" width="22" height="22"><span>Action/title safe guides</span></dt>
+            <dd>Show the action-safe and title-safe areas.</dd>
+          </div>
+          <div class="tool" id="tool-frame-mask">
+            <dt><img src="assets/icons/frame-mask.svg" alt="" width="22" height="22"><span>16:9 frame mask</span></dt>
+            <dd>Show the boundaries of a 16:9 frame.</dd>
+          </div>
+          <div class="tool" id="tool-roi">
+            <dt><img src="assets/icons/roi.svg" alt="" width="22" height="22"><span>ROI</span></dt>
+            <dd>Turn this tool on and <kbd>Shift</kbd>-drag in the viewer to define a region of interest.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="analysis" aria-labelledby="analysis-title">
+        <h2 id="analysis-title">Analysis and display</h2>
+        <dl>
+          <div class="tool" id="tool-pixel-picker">
+            <dt><img src="assets/icons/pixel-picker.svg" alt="" width="22" height="22"><span>Pixel analysis</span></dt>
+            <dd><kbd>Ctrl</kbd>-drag in the viewer to sample pixels. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>-drag to sample an area average.</dd>
+          </div>
+          <div class="tool" id="tool-fullscreen">
+            <dt><img src="assets/icons/fullscreen.svg" alt="" width="22" height="22"><span>Full-screen viewer <kbd>F</kbd></span></dt>
+            <dd>Enter full screen. Press <kbd>F</kbd> again or press <kbd>Esc</kbd> to return.</dd>
+          </div>
+          <div class="tool" id="tool-pixel-info">
+            <dt><img src="assets/icons/pixel-info.svg" alt="" width="22" height="22"><span>Pixel information bar</span></dt>
+            <dd>Show or hide the source and pixel information strip below the viewer.</dd>
+          </div>
+          <div class="tool" id="tool-panel-right">
+            <dt><img src="assets/icons/panel-right.svg" alt="" width="22" height="22"><span>Inspector</span></dt>
+            <dd>Open the right-hand panel with source information and tools.</dd>
+          </div>
+        </dl>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
