@@ -10,8 +10,9 @@
   <link rel="icon" href="assets/haus-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
   <script src="language.js?v=2" defer></script>
+  <script src="guide-redirect.js?v=10" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -36,76 +37,34 @@
           <svg class="language-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.25 3.5 3.5 3.5-3.5"/></svg>
         </summary>
         <ul class="language-options" aria-label="Choose language">
-          <li><a lang="ko" hreflang="ko" href="./?v=9"><span>한국어</span></a></li>
-          <li><a lang="en" hreflang="en" href="en.html?v=9" aria-current="true"><span>English</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
+          <li><a lang="ko" hreflang="ko" href="./?v=10"><span>한국어</span></a></li>
+          <li><a lang="en" hreflang="en" href="en.html?v=10" aria-current="true"><span>English</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
         </ul>
       </details>
     </div>
   </header>
-  <main id="content" class="wrap layout">
+  <main id="content" class="wrap layout guide-layout guide-home">
     <div class="intro">
       <p class="context">Documentation</p>
       <h1>HAUS Player guide</h1>
-      <p class="intro-copy">Open media, navigate the timeline, compare takes, inspect color and export a review file.</p>
+      <p class="intro-copy">Choose a chapter, or start below by opening your media.</p>
     </div>
-    <nav class="contents" aria-label="On this page">
-      <p>On this page</p>
-      <ul>
+    <aside class="contents guide-contents">
+      <nav aria-label="On this page">
+        <p>On this page</p>
+        <ul>
         <li><a href="#start">Quick start</a></li>
-        <li><a href="#view">View scale</a></li>
-        <li><a href="#layers">Pixels and layers</a></li>
-        <li><a href="#guides">Frame guides</a></li>
-        <li><a href="#analysis">Analysis and display</a></li>
-    <!-- guide:toc -->
         <li><a href="#media">Open media</a></li>
-        <li><a href="#playback">Playback controls</a></li>
-        <li><a href="#timeline">Timeline and In/Out</a></li>
-        <li><a href="#compare">A/B comparison</a></li>
-        <li><a href="#inspector">Inspector and sources</a></li>
-        <li><a href="#color">OCIO color management</a></li>
-        <li><a href="#display">Channels and display adjustments</a></li>
-        <li><a href="#scopes">Video scopes</a></li>
-        <li><a href="#burn-in">Burn-in</a></li>
-        <li><a href="#capture">Capture the current frame</a></li>
-        <li><a href="#export">Export the timeline</a></li>
-        <li><a href="#settings">App settings</a></li>
-        <li><a href="#support">Help and updates</a></li>
-    <!-- /guide:toc -->
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </aside>
     <article>
-      <figure class="toolbar">
-        <figcaption>
-          <strong>Viewer toolbar</strong>
-          <span>Select an icon to jump to the tool’s description.</span>
-        </figcaption>
-        <div class="toolbar-groups">
-          <div class="tool-group" role="group" aria-label="View scale">
-            <a href="#tool-fit" aria-label="Fit" title="Fit"><img src="assets/icons/fit.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-one-to-one" aria-label="1:1" title="1:1"><img src="assets/icons/one-to-one.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-interpolation" aria-label="Smooth image interpolation" title="Smooth image interpolation"><img src="assets/icons/interpolation.svg" alt="" width="22" height="22"></a>
-          </div>
-          <div class="tool-group" role="group" aria-label="Pixels and layers">
-            <a href="#tool-checker" aria-label="Checkerboard transparency" title="Checkerboard transparency"><img src="assets/icons/checker.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-grid" aria-label="Pixel grid" title="Pixel grid"><img src="assets/icons/grid.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-layer-sheet" aria-label="Layer Contact Sheet" title="Layer Contact Sheet"><img src="assets/icons/layer-sheet.svg" alt="" width="22" height="22"></a>
-          </div>
-          <div class="tool-group" role="group" aria-label="Frame guides">
-            <a href="#tool-image-boundary" aria-label="Image boundary" title="Image boundary"><img src="assets/icons/image-boundary.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-center-marker" aria-label="Center marker" title="Center marker"><img src="assets/icons/center-marker.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-safe-area" aria-label="Action/title safe guides" title="Action/title safe guides"><img src="assets/icons/safe-area.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-frame-mask" aria-label="16:9 frame mask" title="16:9 frame mask"><img src="assets/icons/frame-mask.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-roi" aria-label="ROI" title="ROI"><img src="assets/icons/roi.svg" alt="" width="22" height="22"></a>
-          </div>
-          <div class="tool-group" role="group" aria-label="Analysis and display">
-            <a href="#tool-pixel-picker" aria-label="Pixel analysis" title="Pixel analysis"><img src="assets/icons/pixel-picker.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-fullscreen" aria-label="Full-screen viewer" title="Full-screen viewer"><img src="assets/icons/fullscreen.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-pixel-info" aria-label="Pixel information bar" title="Pixel information bar"><img src="assets/icons/pixel-info.svg" alt="" width="22" height="22"></a>
-            <a href="#tool-panel-right" aria-label="Inspector" title="Inspector"><img src="assets/icons/panel-right.svg" alt="" width="22" height="22"></a>
-          </div>
-        </div>
-      </figure>
-
+      <ul class="chapter-index" aria-label="Guide chapters">
+          <li><a href="guide-viewer-en.html"><strong>Viewer tools</strong><span>Explore zoom, pixels, layers, frame guides and pixel analysis.</span></a></li>
+          <li><a href="guide-playback-en.html"><strong>Playback and A/B comparison</strong><span>Navigate the timeline, mark In/Out and compare two sources.</span></a></li>
+          <li><a href="guide-color-en.html"><strong>Color and scopes</strong><span>Use OCIO, display channels and adjustments, and video scopes.</span></a></li>
+          <li><a href="guide-output-en.html"><strong>Output and settings</strong><span>Add burn-in, capture frames, export and manage app settings and updates.</span></a></li>
+      </ul>
       <section id="start" aria-labelledby="start-title">
         <h2 id="start-title">Quick start</h2>
         <figure class="native-example" data-guide-example="start">
@@ -117,103 +76,6 @@
           <li>Enable the tool you need for frame guides or pixel analysis.</li>
         </ol>
       </section>
-
-      <section id="view" aria-labelledby="view-title">
-        <h2 id="view-title">View scale</h2>
-        <figure class="native-example" data-guide-example="view">
-          <img src="assets/guide/view.svg" width="720" height="82" alt="View scale in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl>
-          <div class="tool" id="tool-fit">
-            <dt><img src="assets/icons/fit.svg" alt="" width="22" height="22"><span>Fit <kbd>H</kbd></span></dt>
-            <dd>Scale the image to fit inside the viewer.</dd>
-          </div>
-          <div class="tool" id="tool-one-to-one">
-            <dt><img src="assets/icons/one-to-one.svg" alt="" width="22" height="22"><span>1:1 <kbd>1</kbd></span></dt>
-            <dd>Display the source at its native pixel size.</dd>
-          </div>
-          <div class="tool" id="tool-interpolation">
-            <dt><img src="assets/icons/interpolation.svg" alt="" width="22" height="22"><span>Smooth image interpolation</span></dt>
-            <dd>Smooth the image when scaling. Turn this off to inspect distinct pixel edges.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="layers" aria-labelledby="layers-title">
-        <h2 id="layers-title">Pixels and layers</h2>
-        <figure class="native-example" data-guide-example="layers">
-          <img src="assets/guide/layers.svg" width="720" height="167" alt="Pixels and layers in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl>
-          <div class="tool" id="tool-checker">
-            <dt><img src="assets/icons/checker.svg" alt="" width="22" height="22"><span>Checkerboard transparency</span></dt>
-            <dd>Show a checkerboard behind transparent areas to inspect alpha.</dd>
-          </div>
-          <div class="tool" id="tool-grid">
-            <dt><img src="assets/icons/grid.svg" alt="" width="22" height="22"><span>Pixel grid</span></dt>
-            <dd>Show the boundaries between pixels when inspecting a zoomed-in image.</dd>
-          </div>
-          <div class="tool" id="tool-layer-sheet">
-            <dt><img src="assets/icons/layer-sheet.svg" alt="" width="22" height="22"><span>Layer Contact Sheet</span></dt>
-            <dd>Tile the AOVs for the current frame of a multilayer source. Select a tile to open the corresponding pass.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="guides" aria-labelledby="guides-title">
-        <h2 id="guides-title">Frame guides</h2>
-        <figure class="native-example" data-guide-example="guides">
-          <img src="assets/guide/guides.svg" width="720" height="174" alt="Frame guides in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl>
-          <div class="tool" id="tool-image-boundary">
-            <dt><img src="assets/icons/image-boundary.svg" alt="" width="22" height="22"><span>Image boundary</span></dt>
-            <dd>Draw a one-pixel outline just outside the image to separate dark edges from the viewer background.</dd>
-          </div>
-          <div class="tool" id="tool-center-marker">
-            <dt><img src="assets/icons/center-marker.svg" alt="" width="22" height="22"><span>Center marker</span></dt>
-            <dd>Mark the center of the image.</dd>
-          </div>
-          <div class="tool" id="tool-safe-area">
-            <dt><img src="assets/icons/safe-area.svg" alt="" width="22" height="22"><span>Action/title safe guides</span></dt>
-            <dd>Show the action-safe and title-safe areas.</dd>
-          </div>
-          <div class="tool" id="tool-frame-mask">
-            <dt><img src="assets/icons/frame-mask.svg" alt="" width="22" height="22"><span>16:9 frame mask</span></dt>
-            <dd>Show the boundaries of a 16:9 frame.</dd>
-          </div>
-          <div class="tool" id="tool-roi">
-            <dt><img src="assets/icons/roi.svg" alt="" width="22" height="22"><span>ROI</span></dt>
-            <dd>Turn this tool on and <kbd>Shift</kbd>-drag in the viewer to define a region of interest.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="analysis" aria-labelledby="analysis-title">
-        <h2 id="analysis-title">Analysis and display</h2>
-        <figure class="native-example" data-guide-example="analysis">
-          <img src="assets/guide/analysis.svg" width="720" height="119" alt="Analysis and display in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl>
-          <div class="tool" id="tool-pixel-picker">
-            <dt><img src="assets/icons/pixel-picker.svg" alt="" width="22" height="22"><span>Pixel analysis</span></dt>
-            <dd><kbd>Ctrl</kbd>-drag in the viewer to sample pixels. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>-drag to sample an area average.</dd>
-          </div>
-          <div class="tool" id="tool-fullscreen">
-            <dt><img src="assets/icons/fullscreen.svg" alt="" width="22" height="22"><span>Full-screen viewer <kbd>F</kbd></span></dt>
-            <dd>Enter full screen. Press <kbd>F</kbd> again or press <kbd>Esc</kbd> to return.</dd>
-          </div>
-          <div class="tool" id="tool-pixel-info">
-            <dt><img src="assets/icons/pixel-info.svg" alt="" width="22" height="22"><span>Pixel information bar</span></dt>
-            <dd>Show or hide the source and pixel information strip below the viewer.</dd>
-          </div>
-          <div class="tool" id="tool-panel-right">
-            <dt><img src="assets/icons/panel-right.svg" alt="" width="22" height="22"><span>Inspector</span></dt>
-            <dd>Open the right-hand panel with source information and tools.</dd>
-          </div>
-        </dl>
-      </section>
-    <!-- guide:content -->
       <section id="media" aria-labelledby="media-title">
         <h2 id="media-title">Open media</h2>
         <figure class="native-example" data-guide-example="media">
@@ -250,267 +112,6 @@
           </div>
         </dl>
       </section>
-
-      <section id="playback" aria-labelledby="playback-title">
-        <h2 id="playback-title">Playback controls</h2>
-        <figure class="native-example" data-guide-example="playback">
-          <img src="assets/guide/playback.svg" width="720" height="59" alt="Playback controls in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Playback direction</dt>
-            <dd>Use <kbd>Space</kbd> to play or pause. Use <kbd>J</kbd> for reverse, <kbd>K</kbd> to pause and <kbd>L</kbd> for forward playback.</dd>
-          </div>
-          <div class="tool">
-            <dt>Frame navigation</dt>
-            <dd>Use <kbd>Home</kbd> and <kbd>End</kbd> for the first and last frame or <kbd>←</kbd> and <kbd>→</kbd> to step one frame. Set the multi-frame step size beside the transport controls.</dd>
-          </div>
-          <div class="tool">
-            <dt>Rate and looping</dt>
-            <dd>Use the bottom FPS control to set the playback rate. Loop repeats, Once stops at the end and Ping alternates direction.</dd>
-          </div>
-          <div class="tool">
-            <dt>Direct seek</dt>
-            <dd>Choose frame or timecode display with F or TC and enter a position in the field between the transport buttons.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="timeline" aria-labelledby="timeline-title">
-        <h2 id="timeline-title">Timeline and In/Out</h2>
-        <figure class="native-example" data-guide-example="timeline">
-          <img src="assets/guide/timeline.svg" width="720" height="121" alt="Timeline and In/Out in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Seek and range</dt>
-            <dd>Click the ruler or drag the playhead. Select Global, Input or In/Out to use the whole timeline, active input or marked interval.</dd>
-          </div>
-          <div class="tool">
-            <dt>Set and drag In/Out</dt>
-            <dd>Press <kbd>I</kbd> and <kbd>O</kbd> at the current position or use the bracket buttons. Hover over the teal In or amber Out marker for the drag cursor, then drag the marker horizontally.</dd>
-          </div>
-          <div class="tool">
-            <dt>Source strips</dt>
-            <dd>Use TL to show the A/B source strips. They show where each input sits on the global timeline. Adjust Timeline Start in SRC to line up takes.</dd>
-          </div>
-          <div class="tool">
-            <dt>Cache feedback</dt>
-            <dd>Blue segments show cached frames. See Settings → Playback for the memory budget and inspector INFO for playback health.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="compare" aria-labelledby="compare-title">
-        <h2 id="compare-title">A/B comparison</h2>
-        <figure class="native-example" data-guide-example="compare">
-          <img src="assets/guide/compare.svg" width="720" height="193" alt="A/B comparison in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Comparison modes</dt>
-            <dd>Enable the comparison control or press <kbd>W</kbd>. Choose wipe, over, difference, horizontal, vertical or tile. In SRC, select A or B to see that input on its own.</dd>
-          </div>
-          <div class="tool">
-            <dt>Wipe and Overlay</dt>
-            <dd>Move the wipe divider in the viewer or adjust Wipe X, Y and Angle. Set Mix in Overlay to change the blend.</dd>
-          </div>
-          <div class="tool">
-            <dt>Split and Difference</dt>
-            <dd>Use Difference to inspect pixel differences or Horizontal, Vertical and Tile for side-by-side review. Use Match Source Sizes when the inputs have different dimensions.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="inspector" aria-labelledby="inspector-title">
-        <h2 id="inspector-title">Inspector and sources</h2>
-        <figure class="native-example" data-guide-example="inspector">
-          <img src="assets/guide/inspector.svg" width="720" height="228" alt="Inspector and sources in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>INFO</dt>
-            <dd>Inspect visible output, path, raster, channels, codec, rate, frame range and playback health. Use COPY SOURCE PATH to copy the path.</dd>
-          </div>
-          <div class="tool">
-            <dt>SRC</dt>
-            <dd>Select A or B to inspect its path and source and timeline ranges. Set TIMELINE START and use RESET to restore it. The panel also offers import or replace, clear and swap controls.</dd>
-          </div>
-          <div class="tool">
-            <dt>COLOR and TOOLBOX</dt>
-            <dd>Use COLOR for color processing and display adjustments. TOOLBOX provides burn-in, frame capture, timeline export and quick tools.</dd>
-          </div>
-          <div class="tool">
-            <dt>Pixel sources</dt>
-            <dd>When present, switch between available RGB, alpha and Cryptomatte views in the SRC source adjustments.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="color" aria-labelledby="color-title">
-        <h2 id="color-title">OCIO color management</h2>
-        <figure class="native-example" data-guide-example="color">
-          <img src="assets/guide/color.svg" width="720" height="159" alt="OCIO color management in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>IN and IP</dt>
-            <dd>IN identifies the source color space and IP selects the viewing transform. With color management enabled, processing runs IN → ACEScg → IP.</dd>
-          </div>
-          <div class="tool">
-            <dt>Automatic and manual selection</dt>
-            <dd>Use source metadata or defaults, or explicitly select an input color space. Leave IP on Auto or choose a viewing transform from the configuration. Manage the OCIO configuration in Settings → Color management.</dd>
-          </div>
-          <div class="tool">
-            <dt>Bypass color transforms</dt>
-            <dd>Turn the color engine Off in COLOR to bypass IN and IP. Check input and output selections before comparing or exporting.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="display" aria-labelledby="display-title">
-        <h2 id="display-title">Channels and display adjustments</h2>
-        <figure class="native-example" data-guide-example="display">
-          <img src="assets/guide/display.svg" width="720" height="96" alt="Channels and display adjustments in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Channel views</dt>
-            <dd>Choose RGB <kbd>C</kbd>, Red <kbd>R</kbd>, Green <kbd>G</kbd>, Blue <kbd>B</kbd>, Alpha <kbd>A</kbd> or Luminance <kbd>Y</kbd> in the Viewer menu.</dd>
-          </div>
-          <div class="tool">
-            <dt>Display controls</dt>
-            <dd>Use SHIFT, aperture, Y and S to adjust offset, gain, gamma and saturation. COLOR provides input-specific values, Negative, Adapt Range and Reset.</dd>
-          </div>
-          <div class="tool">
-            <dt>Pixel range and zoom</dt>
-            <dd>Use Viewer → Adapt to Full Pixel Range or <kbd>Shift</kbd>+<kbd>R</kbd> to adapt the pixel range. Choose zoom and pixel ratios from the viewer controls.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="scopes" aria-labelledby="scopes-title">
-        <h2 id="scopes-title">Video scopes</h2>
-        <figure class="native-example" data-guide-example="scopes">
-          <img src="assets/guide/scopes.svg" width="720" height="221" alt="Video scopes in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Four scopes</dt>
-            <dd>Open Scopes or press <kbd>F6</kbd>. Luma Waveform shows brightness, RGB Parade shows channel levels, Vectorscope shows hue and saturation, and RGB Histogram shows value distributions.</dd>
-          </div>
-          <div class="tool">
-            <dt>Measurement settings</dt>
-            <dd>Choose Rec.709 or Rec.2020, and the 0–100% or extended range. Freeze holds the current analysis. Review statistics in each scope.</dd>
-          </div>
-          <div class="tool">
-            <dt>Layout</dt>
-            <dd>Choose Auto layout, 2 × 2, 4 across, 4 stacked or Float. Drag the grip to dock at the viewer edge or detach.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="burn-in" aria-labelledby="burn-in-title">
-        <h2 id="burn-in-title">Burn-in</h2>
-        <figure class="native-example" data-guide-example="burn-in">
-          <img src="assets/guide/burn-in.svg" width="720" height="183" alt="Burn-in in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Enable overlay</dt>
-            <dd>Turn on Show Burn-In Data in inspector TOOLBOX. The overlay displays vendor, project, date, version and frame information for review.</dd>
-          </div>
-          <div class="tool">
-            <dt>Configure fields</dt>
-            <dd>Use burn-in settings under Settings → Viewer to configure fields, date, version, frame counter and background. Check the overlay in the viewer before capture or export.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="capture" aria-labelledby="capture-title">
-        <h2 id="capture-title">Capture the current frame</h2>
-        <figure class="native-example" data-guide-example="capture">
-          <img src="assets/guide/capture.svg" width="720" height="145" alt="Capture the current frame in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Clipboard and PNG</dt>
-            <dd>Choose TOOLBOX → FRAME OUTPUT → CAPTURE CURRENT FRAME… and choose COPY for the clipboard or SAVE... for a PNG file.</dd>
-          </div>
-          <div class="tool">
-            <dt>Capture area</dt>
-            <dd>The frame uses the current comparison and display settings. Output follows the image bounds, so viewer zoom and pan leave the capture area unchanged. Enabled guides and burn-in can appear in the result.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="export" aria-labelledby="export-title">
-        <h2 id="export-title">Export the timeline</h2>
-        <figure class="native-example" data-guide-example="export">
-          <img src="assets/guide/export.svg" width="720" height="396" alt="Export the timeline in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Formats and range</dt>
-            <dd>Open File → Export Current View… or TIMELINE EXPORT in TOOLBOX. Select MP4 video or a PNG or JPEG sequence, and choose the destination, frame range and resolution.</dd>
-          </div>
-          <div class="tool">
-            <dt>Video and audio</dt>
-            <dd>Choose an available MP4 preset and include audio when needed. Check the 100% or 50% resolution and the selected In/Out interval before starting.</dd>
-          </div>
-          <div class="tool">
-            <dt>Progress</dt>
-            <dd>Follow the export progress and cancel if necessary.</dd>
-          </div>
-          <div class="tool">
-            <dt>Sequences and review overlays</dt>
-            <dd>In Image Sequence, choose PNG or JPEG and review the file pattern. Export includes display color, A/B comparison, guides, ROI and burn-in.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="settings" aria-labelledby="settings-title">
-        <h2 id="settings-title">App settings</h2>
-        <figure class="native-example" data-guide-example="settings">
-          <img src="assets/guide/settings.svg" width="720" height="286" alt="App settings in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Appearance and Viewer</dt>
-            <dd>Adjust UI scale and viewer background in Appearance. Set viewer defaults and burn-in fields in Viewer.</dd>
-          </div>
-          <div class="tool">
-            <dt>Color management and Playback</dt>
-            <dd>Set the OCIO configuration and color defaults. In Playback, adjust the cache budget shared by A and B and the responsiveness policy.</dd>
-          </div>
-          <div class="tool">
-            <dt>Diagnostics and Default apps</dt>
-            <dd>Diagnostics can display EXR test patterns in an empty viewer. On Windows, Default apps opens the system default app settings.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="support" aria-labelledby="support-title">
-        <h2 id="support-title">Help and updates</h2>
-        <figure class="native-example" data-guide-example="support">
-          <img src="assets/guide/support.svg" width="720" height="151" alt="Help and updates in HAUS Player" loading="lazy" decoding="async">
-        </figure>
-        <dl class="feature-details">
-          <div class="tool">
-            <dt>Updates</dt>
-            <dd>Use Settings → Updates to check for updates and view release notes. Supported Windows installations can apply an update in the app. For the portable version, download a new build from the Download page.</dd>
-          </div>
-          <div class="tool">
-            <dt>Diagnostics</dt>
-            <dd>Help → Copy Diagnostics copies environment and playback information. Settings → About identifies the app version and component details.</dd>
-          </div>
-          <div class="tool">
-            <dt>Document</dt>
-            <dd>Choose Help → Document to open this guide. Use the globe in the site header to switch between Korean and English or go to Download for installers.</dd>
-          </div>
-        </dl>
-      </section>
-    <!-- /guide:content -->
     </article>
   </main>
   <!-- Generated footer: scripts/sync-doc-layout.ps1 -->

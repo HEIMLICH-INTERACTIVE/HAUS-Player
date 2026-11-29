@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OCIO, 채널과 화면 조정, 비디오 스코프를 사용합니다.">
+  <title>색 관리와 스코프 · HAUS Player</title>
+  <link rel="alternate" hreflang="ko" href="guide-color.html">
+  <link rel="alternate" hreflang="en" href="guide-color-en.html">
+  <link rel="icon" href="assets/haus-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script src="language.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 이동</a>
+  <!-- Generated header: scripts/sync-doc-layout.ps1 -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="HAUS Player · 문서">
+        <img src="assets/haus-wordmark.svg" width="404" height="63" alt="HAUS Player">
+      </a>
+      <nav class="site-links" aria-label="사이트 메뉴">
+        <a href="./" aria-current="page">문서</a>
+        <a href="download.html">다운로드</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+      <details class="languages">
+        <summary aria-label="언어 선택" title="언어 선택">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <ellipse cx="12" cy="12" rx="4" ry="9"/>
+            <path d="M3 12h18"/>
+          </svg>
+          <svg class="language-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.25 3.5 3.5 3.5-3.5"/></svg>
+        </summary>
+        <ul class="language-options" aria-label="언어 선택">
+          <li><a lang="ko" hreflang="ko" href="guide-color.html?v=10" aria-current="true"><span>한국어</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
+          <li><a lang="en" hreflang="en" href="guide-color-en.html?v=10"><span>English</span></a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+  <main id="content" class="wrap layout guide-layout">
+    <div class="intro">
+      <p class="context"><a href="./">HAUS Player 사용 가이드</a></p>
+      <h1>색 관리와 스코프</h1>
+      <p class="intro-copy">OCIO, 채널과 화면 조정, 비디오 스코프를 사용합니다.</p>
+    </div>
+    <aside class="contents guide-contents">
+      <nav aria-label="문서 목차">
+        <p>문서 목차</p>
+        <ul>
+        <li><a href="./">빠른 시작</a></li>
+        <li><a href="guide-viewer.html">뷰어 도구</a></li>
+        <li><a href="guide-playback.html">재생과 A/B 비교</a></li>
+        <li><a href="guide-color.html" aria-current="page">색 관리와 스코프</a></li>
+        <li><a href="guide-output.html">출력과 설정</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="이 페이지에서">
+        <p>이 페이지에서</p>
+        <ul>
+        <li><a href="#color">OCIO 색 관리</a></li>
+        <li><a href="#display">채널과 화면 조정</a></li>
+        <li><a href="#scopes">비디오 스코프</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <article>
+      <section id="color" aria-labelledby="color-title">
+        <h2 id="color-title">OCIO 색 관리</h2>
+        <figure class="native-example" data-guide-example="color">
+          <img src="assets/guide/color.svg" width="720" height="159" alt="HAUS Player에서 보는 OCIO 색 관리" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>IN과 IP</dt>
+            <dd>IN은 원본의 색 공간을 지정하고 IP는 뷰어 출력 변환을 적용합니다. 색 관리가 켜져 있으면 IN → ACEScg → IP 순서로 처리합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>자동·수동 선택</dt>
+            <dd>소스 메타데이터나 기본값을 이용하거나 입력 색 공간을 직접 선택합니다. IP를 Auto로 두거나 구성에 포함된 출력 변환을 선택합니다. Settings → Color management에서 OCIO 구성을 관리합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>변환 끄기</dt>
+            <dd>COLOR에서 색 관리 엔진을 Off로 전환하면 IN과 IP를 우회합니다. 입력과 출력 선택을 확인한 뒤 비교하거나 내보냅니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="display" aria-labelledby="display-title">
+        <h2 id="display-title">채널과 화면 조정</h2>
+        <figure class="native-example" data-guide-example="display">
+          <img src="assets/guide/display.svg" width="720" height="96" alt="HAUS Player에서 보는 채널과 화면 조정" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>채널 선택</dt>
+            <dd>Viewer 메뉴에서 RGB <kbd>C</kbd>, Red <kbd>R</kbd>, Green <kbd>G</kbd>, Blue <kbd>B</kbd>, Alpha <kbd>A</kbd>, Luminance <kbd>Y</kbd>를 선택합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>표시 조정</dt>
+            <dd>SHIFT, 조리개 값, Y, S로 오프셋·게인·감마·채도를 조절합니다. COLOR에서 입력별 값, Negative, Adapt Range와 Reset을 확인합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>픽셀 범위와 확대</dt>
+            <dd>Viewer → Adapt to Full Pixel Range 또는 <kbd>Shift</kbd>+<kbd>R</kbd>로 픽셀 범위를 맞춥니다. 뷰어의 배율과 픽셀 비율 메뉴에서 크기를 선택할 수 있습니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="scopes" aria-labelledby="scopes-title">
+        <h2 id="scopes-title">비디오 스코프</h2>
+        <figure class="native-example" data-guide-example="scopes">
+          <img src="assets/guide/scopes.svg" width="720" height="221" alt="HAUS Player에서 보는 비디오 스코프" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>네 가지 스코프</dt>
+            <dd>Scopes 또는 <kbd>F6</kbd>을 누릅니다. Luma Waveform은 밝기, RGB Parade는 채널별 레벨, Vectorscope는 색상과 채도, RGB Histogram은 값의 분포를 보여줍니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>측정 설정</dt>
+            <dd>Rec.709 또는 Rec.2020, 0–100% 또는 확장 레인지를 선택합니다. Freeze로 현재 분석을 고정하고 스코프별 통계를 확인합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>배치</dt>
+            <dd>자동, 2 × 2, 가로 4개, 세로 4개 또는 Float를 선택합니다. 그립을 끌어 뷰어 가장자리에 배치하거나 분리합니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <nav class="chapter-pagination" aria-label="이전·다음 문서">
+        <a href="guide-playback.html" rel="prev">재생과 A/B 비교</a>
+        <a href="guide-output.html" rel="next">출력과 설정</a>
+      </nav>
+    </article>
+  </main>
+  <!-- Generated footer: scripts/sync-doc-layout.ps1 -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="footer-brand" href="./">HAUS Player</a>
+      <nav class="footer-links" aria-label="푸터 메뉴">
+        <a href="./" aria-current="page">문서</a>
+        <a href="download.html">다운로드</a>
+        <a href="sitemap.html">사이트맵</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

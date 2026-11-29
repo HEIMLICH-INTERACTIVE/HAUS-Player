@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="배율, 픽셀과 레이어, 프레임 가이드, 픽셀 분석을 살펴봅니다.">
+  <title>뷰어 도구 · HAUS Player</title>
+  <link rel="alternate" hreflang="ko" href="guide-viewer.html">
+  <link rel="alternate" hreflang="en" href="guide-viewer-en.html">
+  <link rel="icon" href="assets/haus-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script src="language.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 이동</a>
+  <!-- Generated header: scripts/sync-doc-layout.ps1 -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="HAUS Player · 문서">
+        <img src="assets/haus-wordmark.svg" width="404" height="63" alt="HAUS Player">
+      </a>
+      <nav class="site-links" aria-label="사이트 메뉴">
+        <a href="./" aria-current="page">문서</a>
+        <a href="download.html">다운로드</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+      <details class="languages">
+        <summary aria-label="언어 선택" title="언어 선택">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <ellipse cx="12" cy="12" rx="4" ry="9"/>
+            <path d="M3 12h18"/>
+          </svg>
+          <svg class="language-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.25 3.5 3.5 3.5-3.5"/></svg>
+        </summary>
+        <ul class="language-options" aria-label="언어 선택">
+          <li><a lang="ko" hreflang="ko" href="guide-viewer.html?v=10" aria-current="true"><span>한국어</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
+          <li><a lang="en" hreflang="en" href="guide-viewer-en.html?v=10"><span>English</span></a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+  <main id="content" class="wrap layout guide-layout">
+    <div class="intro">
+      <p class="context"><a href="./">HAUS Player 사용 가이드</a></p>
+      <h1>뷰어 도구</h1>
+      <p class="intro-copy">배율, 픽셀과 레이어, 프레임 가이드, 픽셀 분석을 살펴봅니다.</p>
+    </div>
+    <aside class="contents guide-contents">
+      <nav aria-label="문서 목차">
+        <p>문서 목차</p>
+        <ul>
+        <li><a href="./">빠른 시작</a></li>
+        <li><a href="guide-viewer.html" aria-current="page">뷰어 도구</a></li>
+        <li><a href="guide-playback.html">재생과 A/B 비교</a></li>
+        <li><a href="guide-color.html">색 관리와 스코프</a></li>
+        <li><a href="guide-output.html">출력과 설정</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="이 페이지에서">
+        <p>이 페이지에서</p>
+        <ul>
+        <li><a href="#view">보기 배율</a></li>
+        <li><a href="#layers">픽셀과 레이어</a></li>
+        <li><a href="#guides">프레임 가이드</a></li>
+        <li><a href="#analysis">분석과 표시</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <article>
+      <figure class="toolbar">
+        <figcaption>
+          <strong>뷰어 툴바</strong>
+          <span>아이콘을 선택하면 해당 도구의 설명으로 이동합니다.</span>
+        </figcaption>
+        <div class="toolbar-groups">
+          <div class="tool-group" role="group" aria-label="보기 배율">
+            <a href="#tool-fit" aria-label="Fit" title="Fit"><img src="assets/icons/fit.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-one-to-one" aria-label="1:1" title="1:1"><img src="assets/icons/one-to-one.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-interpolation" aria-label="Smooth image interpolation" title="Smooth image interpolation"><img src="assets/icons/interpolation.svg" alt="" width="22" height="22"></a>
+          </div>
+          <div class="tool-group" role="group" aria-label="픽셀과 레이어">
+            <a href="#tool-checker" aria-label="Checkerboard transparency" title="Checkerboard transparency"><img src="assets/icons/checker.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-grid" aria-label="Pixel grid" title="Pixel grid"><img src="assets/icons/grid.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-layer-sheet" aria-label="Layer Contact Sheet" title="Layer Contact Sheet"><img src="assets/icons/layer-sheet.svg" alt="" width="22" height="22"></a>
+          </div>
+          <div class="tool-group" role="group" aria-label="프레임 가이드">
+            <a href="#tool-image-boundary" aria-label="Image boundary" title="Image boundary"><img src="assets/icons/image-boundary.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-center-marker" aria-label="Center marker" title="Center marker"><img src="assets/icons/center-marker.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-safe-area" aria-label="Action/title safe guides" title="Action/title safe guides"><img src="assets/icons/safe-area.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-frame-mask" aria-label="16:9 frame mask" title="16:9 frame mask"><img src="assets/icons/frame-mask.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-roi" aria-label="ROI" title="ROI"><img src="assets/icons/roi.svg" alt="" width="22" height="22"></a>
+          </div>
+          <div class="tool-group" role="group" aria-label="분석과 표시">
+            <a href="#tool-pixel-picker" aria-label="Pixel analysis" title="Pixel analysis"><img src="assets/icons/pixel-picker.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-fullscreen" aria-label="Full-screen viewer" title="Full-screen viewer"><img src="assets/icons/fullscreen.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-pixel-info" aria-label="Pixel information bar" title="Pixel information bar"><img src="assets/icons/pixel-info.svg" alt="" width="22" height="22"></a>
+            <a href="#tool-panel-right" aria-label="Inspector" title="Inspector"><img src="assets/icons/panel-right.svg" alt="" width="22" height="22"></a>
+          </div>
+        </div>
+      </figure>
+      <section id="view" aria-labelledby="view-title">
+        <h2 id="view-title">보기 배율</h2>
+        <figure class="native-example" data-guide-example="view">
+          <img src="assets/guide/view.svg" width="720" height="82" alt="HAUS Player에서 보는 보기 배율" loading="lazy" decoding="async">
+        </figure>
+        <dl>
+          <div class="tool" id="tool-fit">
+            <dt><img src="assets/icons/fit.svg" alt="" width="22" height="22"><span lang="en">Fit <kbd>H</kbd></span></dt>
+            <dd>이미지 전체가 뷰어에 들어오도록 배율을 맞춥니다.</dd>
+          </div>
+          <div class="tool" id="tool-one-to-one">
+            <dt><img src="assets/icons/one-to-one.svg" alt="" width="22" height="22"><span lang="en">1:1 <kbd>1</kbd></span></dt>
+            <dd>원본 픽셀 크기로 표시합니다.</dd>
+          </div>
+          <div class="tool" id="tool-interpolation">
+            <dt><img src="assets/icons/interpolation.svg" alt="" width="22" height="22"><span lang="en">Smooth image interpolation</span></dt>
+            <dd>크기를 바꿀 때 픽셀 사이를 부드럽게 보간합니다. 끄면 픽셀 경계가 또렷하게 보입니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="layers" aria-labelledby="layers-title">
+        <h2 id="layers-title">픽셀과 레이어</h2>
+        <figure class="native-example" data-guide-example="layers">
+          <img src="assets/guide/layers.svg" width="720" height="167" alt="HAUS Player에서 보는 픽셀과 레이어" loading="lazy" decoding="async">
+        </figure>
+        <dl>
+          <div class="tool" id="tool-checker">
+            <dt><img src="assets/icons/checker.svg" alt="" width="22" height="22"><span lang="en">Checkerboard transparency</span></dt>
+            <dd>투명 영역 뒤에 체크무늬를 표시해 알파를 확인합니다.</dd>
+          </div>
+          <div class="tool" id="tool-grid">
+            <dt><img src="assets/icons/grid.svg" alt="" width="22" height="22"><span lang="en">Pixel grid</span></dt>
+            <dd>격자로 픽셀 경계를 표시합니다. 이미지를 확대해 검사할 때 사용합니다.</dd>
+          </div>
+          <div class="tool" id="tool-layer-sheet">
+            <dt><img src="assets/icons/layer-sheet.svg" alt="" width="22" height="22"><span lang="en">Layer Contact Sheet</span></dt>
+            <dd>멀티레이어 소스의 현재 프레임에서 AOV를 타일로 펼칩니다. 타일을 누르면 해당 패스를 엽니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="guides" aria-labelledby="guides-title">
+        <h2 id="guides-title">프레임 가이드</h2>
+        <figure class="native-example" data-guide-example="guides">
+          <img src="assets/guide/guides.svg" width="720" height="174" alt="HAUS Player에서 보는 프레임 가이드" loading="lazy" decoding="async">
+        </figure>
+        <dl>
+          <div class="tool" id="tool-image-boundary">
+            <dt><img src="assets/icons/image-boundary.svg" alt="" width="22" height="22"><span lang="en">Image boundary</span></dt>
+            <dd>이미지 바깥을 1픽셀 선으로 표시해 검은 가장자리와 뷰어 배경을 구분합니다.</dd>
+          </div>
+          <div class="tool" id="tool-center-marker">
+            <dt><img src="assets/icons/center-marker.svg" alt="" width="22" height="22"><span lang="en">Center marker</span></dt>
+            <dd>이미지의 중심점을 표시합니다.</dd>
+          </div>
+          <div class="tool" id="tool-safe-area">
+            <dt><img src="assets/icons/safe-area.svg" alt="" width="22" height="22"><span lang="en">Action/title safe guides</span></dt>
+            <dd>액션과 타이틀에 쓰는 두 안전 영역을 표시합니다.</dd>
+          </div>
+          <div class="tool" id="tool-frame-mask">
+            <dt><img src="assets/icons/frame-mask.svg" alt="" width="22" height="22"><span lang="en">16:9 frame mask</span></dt>
+            <dd>16:9 프레임의 경계선을 표시합니다.</dd>
+          </div>
+          <div class="tool" id="tool-roi">
+            <dt><img src="assets/icons/roi.svg" alt="" width="22" height="22"><span lang="en">ROI</span></dt>
+            <dd>이 도구를 켜고 뷰어에서 <kbd>Shift</kbd>를 누른 채 드래그해 관심 영역을 지정합니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="analysis" aria-labelledby="analysis-title">
+        <h2 id="analysis-title">분석과 표시</h2>
+        <figure class="native-example" data-guide-example="analysis">
+          <img src="assets/guide/analysis.svg" width="720" height="119" alt="HAUS Player에서 보는 분석과 표시" loading="lazy" decoding="async">
+        </figure>
+        <dl>
+          <div class="tool" id="tool-pixel-picker">
+            <dt><img src="assets/icons/pixel-picker.svg" alt="" width="22" height="22"><span lang="en">Pixel analysis</span></dt>
+            <dd>뷰어에서 <kbd>Ctrl</kbd>을 누른 채 드래그해 픽셀을 샘플링합니다. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>로 드래그하면 영역 평균을 확인할 수 있습니다.</dd>
+          </div>
+          <div class="tool" id="tool-fullscreen">
+            <dt><img src="assets/icons/fullscreen.svg" alt="" width="22" height="22"><span lang="en">Full-screen viewer <kbd>F</kbd></span></dt>
+            <dd>전체 화면으로 전환합니다. <kbd>F</kbd>를 다시 누르거나 <kbd>Esc</kbd>로 돌아옵니다.</dd>
+          </div>
+          <div class="tool" id="tool-pixel-info">
+            <dt><img src="assets/icons/pixel-info.svg" alt="" width="22" height="22"><span lang="en">Pixel information bar</span></dt>
+            <dd>뷰어 아래의 소스 및 픽셀 정보 표시줄을 켜거나 끕니다.</dd>
+          </div>
+          <div class="tool" id="tool-panel-right">
+            <dt><img src="assets/icons/panel-right.svg" alt="" width="22" height="22"><span lang="en">Inspector</span></dt>
+            <dd>오른쪽 패널에서 소스 정보와 작업 도구를 확인합니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <nav class="chapter-pagination" aria-label="이전·다음 문서">
+        <a href="./" rel="prev">빠른 시작</a>
+        <a href="guide-playback.html" rel="next">재생과 A/B 비교</a>
+      </nav>
+    </article>
+  </main>
+  <!-- Generated footer: scripts/sync-doc-layout.ps1 -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="footer-brand" href="./">HAUS Player</a>
+      <nav class="footer-links" aria-label="푸터 메뉴">
+        <a href="./" aria-current="page">문서</a>
+        <a href="download.html">다운로드</a>
+        <a href="sitemap.html">사이트맵</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

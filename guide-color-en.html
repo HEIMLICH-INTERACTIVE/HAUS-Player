@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use OCIO, display channels and adjustments, and video scopes.">
+  <title>Color and scopes · HAUS Player</title>
+  <link rel="alternate" hreflang="ko" href="guide-color.html">
+  <link rel="alternate" hreflang="en" href="guide-color-en.html">
+  <link rel="icon" href="assets/haus-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script src="language.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <!-- Generated header: scripts/sync-doc-layout.ps1 -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="en.html" aria-label="HAUS Player · Document">
+        <img src="assets/haus-wordmark.svg" width="404" height="63" alt="HAUS Player">
+      </a>
+      <nav class="site-links" aria-label="Site menu">
+        <a href="en.html" aria-current="page">Document</a>
+        <a href="download-en.html">Download</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+      <details class="languages">
+        <summary aria-label="Choose language" title="Choose language">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <ellipse cx="12" cy="12" rx="4" ry="9"/>
+            <path d="M3 12h18"/>
+          </svg>
+          <svg class="language-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.25 3.5 3.5 3.5-3.5"/></svg>
+        </summary>
+        <ul class="language-options" aria-label="Choose language">
+          <li><a lang="ko" hreflang="ko" href="guide-color.html?v=10"><span>한국어</span></a></li>
+          <li><a lang="en" hreflang="en" href="guide-color-en.html?v=10" aria-current="true"><span>English</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+  <main id="content" class="wrap layout guide-layout">
+    <div class="intro">
+      <p class="context"><a href="en.html">HAUS Player guide</a></p>
+      <h1>Color and scopes</h1>
+      <p class="intro-copy">Use OCIO, display channels and adjustments, and video scopes.</p>
+    </div>
+    <aside class="contents guide-contents">
+      <nav aria-label="Guide chapters">
+        <p>Guide chapters</p>
+        <ul>
+        <li><a href="en.html">Quick start</a></li>
+        <li><a href="guide-viewer-en.html">Viewer tools</a></li>
+        <li><a href="guide-playback-en.html">Playback and A/B comparison</a></li>
+        <li><a href="guide-color-en.html" aria-current="page">Color and scopes</a></li>
+        <li><a href="guide-output-en.html">Output and settings</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="On this page">
+        <p>On this page</p>
+        <ul>
+        <li><a href="#color">OCIO color management</a></li>
+        <li><a href="#display">Channels and display adjustments</a></li>
+        <li><a href="#scopes">Video scopes</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <article>
+      <section id="color" aria-labelledby="color-title">
+        <h2 id="color-title">OCIO color management</h2>
+        <figure class="native-example" data-guide-example="color">
+          <img src="assets/guide/color.svg" width="720" height="159" alt="OCIO color management in HAUS Player" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>IN and IP</dt>
+            <dd>IN identifies the source color space and IP selects the viewing transform. With color management enabled, processing runs IN → ACEScg → IP.</dd>
+          </div>
+          <div class="tool">
+            <dt>Automatic and manual selection</dt>
+            <dd>Use source metadata or defaults, or explicitly select an input color space. Leave IP on Auto or choose a viewing transform from the configuration. Manage the OCIO configuration in Settings → Color management.</dd>
+          </div>
+          <div class="tool">
+            <dt>Bypass color transforms</dt>
+            <dd>Turn the color engine Off in COLOR to bypass IN and IP. Check input and output selections before comparing or exporting.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="display" aria-labelledby="display-title">
+        <h2 id="display-title">Channels and display adjustments</h2>
+        <figure class="native-example" data-guide-example="display">
+          <img src="assets/guide/display.svg" width="720" height="96" alt="Channels and display adjustments in HAUS Player" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>Channel views</dt>
+            <dd>Choose RGB <kbd>C</kbd>, Red <kbd>R</kbd>, Green <kbd>G</kbd>, Blue <kbd>B</kbd>, Alpha <kbd>A</kbd> or Luminance <kbd>Y</kbd> in the Viewer menu.</dd>
+          </div>
+          <div class="tool">
+            <dt>Display controls</dt>
+            <dd>Use SHIFT, aperture, Y and S to adjust offset, gain, gamma and saturation. COLOR provides input-specific values, Negative, Adapt Range and Reset.</dd>
+          </div>
+          <div class="tool">
+            <dt>Pixel range and zoom</dt>
+            <dd>Use Viewer → Adapt to Full Pixel Range or <kbd>Shift</kbd>+<kbd>R</kbd> to adapt the pixel range. Choose zoom and pixel ratios from the viewer controls.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="scopes" aria-labelledby="scopes-title">
+        <h2 id="scopes-title">Video scopes</h2>
+        <figure class="native-example" data-guide-example="scopes">
+          <img src="assets/guide/scopes.svg" width="720" height="221" alt="Video scopes in HAUS Player" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>Four scopes</dt>
+            <dd>Open Scopes or press <kbd>F6</kbd>. Luma Waveform shows brightness, RGB Parade shows channel levels, Vectorscope shows hue and saturation, and RGB Histogram shows value distributions.</dd>
+          </div>
+          <div class="tool">
+            <dt>Measurement settings</dt>
+            <dd>Choose Rec.709 or Rec.2020, and the 0–100% or extended range. Freeze holds the current analysis. Review statistics in each scope.</dd>
+          </div>
+          <div class="tool">
+            <dt>Layout</dt>
+            <dd>Choose Auto layout, 2 × 2, 4 across, 4 stacked or Float. Drag the grip to dock at the viewer edge or detach.</dd>
+          </div>
+        </dl>
+      </section>
+      <nav class="chapter-pagination" aria-label="Previous and next chapters">
+        <a href="guide-playback-en.html" rel="prev">Playback and A/B comparison</a>
+        <a href="guide-output-en.html" rel="next">Output and settings</a>
+      </nav>
+    </article>
+  </main>
+  <!-- Generated footer: scripts/sync-doc-layout.ps1 -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="footer-brand" href="en.html">HAUS Player</a>
+      <nav class="footer-links" aria-label="Footer menu">
+        <a href="en.html" aria-current="page">Document</a>
+        <a href="download-en.html">Download</a>
+        <a href="sitemap-en.html">Sitemap</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

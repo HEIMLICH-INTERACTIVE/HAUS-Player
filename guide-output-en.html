@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Add burn-in, capture frames, export and manage app settings and updates.">
+  <title>Output and settings · HAUS Player</title>
+  <link rel="alternate" hreflang="ko" href="guide-output.html">
+  <link rel="alternate" hreflang="en" href="guide-output-en.html">
+  <link rel="icon" href="assets/haus-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script src="language.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <!-- Generated header: scripts/sync-doc-layout.ps1 -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="en.html" aria-label="HAUS Player · Document">
+        <img src="assets/haus-wordmark.svg" width="404" height="63" alt="HAUS Player">
+      </a>
+      <nav class="site-links" aria-label="Site menu">
+        <a href="en.html" aria-current="page">Document</a>
+        <a href="download-en.html">Download</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+      <details class="languages">
+        <summary aria-label="Choose language" title="Choose language">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <ellipse cx="12" cy="12" rx="4" ry="9"/>
+            <path d="M3 12h18"/>
+          </svg>
+          <svg class="language-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.25 3.5 3.5 3.5-3.5"/></svg>
+        </summary>
+        <ul class="language-options" aria-label="Choose language">
+          <li><a lang="ko" hreflang="ko" href="guide-output.html?v=10"><span>한국어</span></a></li>
+          <li><a lang="en" hreflang="en" href="guide-output-en.html?v=10" aria-current="true"><span>English</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+  <main id="content" class="wrap layout guide-layout">
+    <div class="intro">
+      <p class="context"><a href="en.html">HAUS Player guide</a></p>
+      <h1>Output and settings</h1>
+      <p class="intro-copy">Add burn-in, capture frames, export and manage app settings and updates.</p>
+    </div>
+    <aside class="contents guide-contents">
+      <nav aria-label="Guide chapters">
+        <p>Guide chapters</p>
+        <ul>
+        <li><a href="en.html">Quick start</a></li>
+        <li><a href="guide-viewer-en.html">Viewer tools</a></li>
+        <li><a href="guide-playback-en.html">Playback and A/B comparison</a></li>
+        <li><a href="guide-color-en.html">Color and scopes</a></li>
+        <li><a href="guide-output-en.html" aria-current="page">Output and settings</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="On this page">
+        <p>On this page</p>
+        <ul>
+        <li><a href="#burn-in">Burn-in</a></li>
+        <li><a href="#capture">Capture the current frame</a></li>
+        <li><a href="#export">Export the timeline</a></li>
+        <li><a href="#settings">App settings</a></li>
+        <li><a href="#support">Help and updates</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <article>
+      <section id="burn-in" aria-labelledby="burn-in-title">
+        <h2 id="burn-in-title">Burn-in</h2>
+        <figure class="native-example" data-guide-example="burn-in">
+          <img src="assets/guide/burn-in.svg" width="720" height="183" alt="Burn-in in HAUS Player" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>Enable overlay</dt>
+            <dd>Turn on Show Burn-In Data in inspector TOOLBOX. The overlay displays vendor, project, date, version and frame information for review.</dd>
+          </div>
+          <div class="tool">
+            <dt>Configure fields</dt>
+            <dd>Use burn-in settings under Settings → Viewer to configure fields, date, version, frame counter and background. Check the overlay in the viewer before capture or export.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="capture" aria-labelledby="capture-title">
+        <h2 id="capture-title">Capture the current frame</h2>
+        <figure class="native-example" data-guide-example="capture">
+          <img src="assets/guide/capture.svg" width="720" height="145" alt="Capture the current frame in HAUS Player" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>Clipboard and PNG</dt>
+            <dd>Choose TOOLBOX → FRAME OUTPUT → CAPTURE CURRENT FRAME… and choose COPY for the clipboard or SAVE... for a PNG file.</dd>
+          </div>
+          <div class="tool">
+            <dt>Capture area</dt>
+            <dd>The frame uses the current comparison and display settings. Output follows the image bounds, so viewer zoom and pan leave the capture area unchanged. Enabled guides and burn-in can appear in the result.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="export" aria-labelledby="export-title">
+        <h2 id="export-title">Export the timeline</h2>
+        <figure class="native-example" data-guide-example="export">
+          <img src="assets/guide/export.svg" width="720" height="396" alt="Export the timeline in HAUS Player" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>Formats and range</dt>
+            <dd>Open File → Export Current View… or TIMELINE EXPORT in TOOLBOX. Select MP4 video or a PNG or JPEG sequence, and choose the destination, frame range and resolution.</dd>
+          </div>
+          <div class="tool">
+            <dt>Video and audio</dt>
+            <dd>Choose an available MP4 preset and include audio when needed. Check the 100% or 50% resolution and the selected In/Out interval before starting.</dd>
+          </div>
+          <div class="tool">
+            <dt>Progress</dt>
+            <dd>Follow the export progress and cancel if necessary.</dd>
+          </div>
+          <div class="tool">
+            <dt>Sequences and review overlays</dt>
+            <dd>In Image Sequence, choose PNG or JPEG and review the file pattern. Export includes display color, A/B comparison, guides, ROI and burn-in.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="settings" aria-labelledby="settings-title">
+        <h2 id="settings-title">App settings</h2>
+        <figure class="native-example" data-guide-example="settings">
+          <img src="assets/guide/settings.svg" width="720" height="286" alt="App settings in HAUS Player" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>Appearance and Viewer</dt>
+            <dd>Adjust UI scale and viewer background in Appearance. Set viewer defaults and burn-in fields in Viewer.</dd>
+          </div>
+          <div class="tool">
+            <dt>Color management and Playback</dt>
+            <dd>Set the OCIO configuration and color defaults. In Playback, adjust the cache budget shared by A and B and the responsiveness policy.</dd>
+          </div>
+          <div class="tool">
+            <dt>Diagnostics and Default apps</dt>
+            <dd>Diagnostics can display EXR test patterns in an empty viewer. On Windows, Default apps opens the system default app settings.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="support" aria-labelledby="support-title">
+        <h2 id="support-title">Help and updates</h2>
+        <figure class="native-example" data-guide-example="support">
+          <img src="assets/guide/support.svg" width="720" height="151" alt="Help and updates in HAUS Player" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>Updates</dt>
+            <dd>Use Settings → Updates to check for updates and view release notes. Supported Windows installations can apply an update in the app. For the portable version, download a new build from the Download page.</dd>
+          </div>
+          <div class="tool">
+            <dt>Diagnostics</dt>
+            <dd>Help → Copy Diagnostics copies environment and playback information. Settings → About identifies the app version and component details.</dd>
+          </div>
+          <div class="tool">
+            <dt>Document</dt>
+            <dd>Choose Help → Document to open this guide. Use the globe in the site header to switch between Korean and English or go to Download for installers.</dd>
+          </div>
+        </dl>
+      </section>
+      <nav class="chapter-pagination" aria-label="Previous and next chapters">
+        <a href="guide-color-en.html" rel="prev">Color and scopes</a>
+      </nav>
+    </article>
+  </main>
+  <!-- Generated footer: scripts/sync-doc-layout.ps1 -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="footer-brand" href="en.html">HAUS Player</a>
+      <nav class="footer-links" aria-label="Footer menu">
+        <a href="en.html" aria-current="page">Document</a>
+        <a href="download-en.html">Download</a>
+        <a href="sitemap-en.html">Sitemap</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

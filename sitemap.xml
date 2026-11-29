@@ -11,6 +11,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/en.html"/>
   </url>
   <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-viewer.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-viewer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-viewer-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-viewer-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-viewer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-viewer-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-playback.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-playback.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-playback-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-playback-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-playback.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-playback-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-color.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-color.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-color-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-color-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-color.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-color-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-output.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-output.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-output-en.html"/>
+  </url>
+  <url>
+    <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-output-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-output.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/guide-output-en.html"/>
+  </url>
+  <url>
     <loc>https://heimlich-interactive.github.io/HMLH-HAUS-Player/download.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/download.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://heimlich-interactive.github.io/HMLH-HAUS-Player/download-en.html"/>

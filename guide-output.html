@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="번인과 프레임 캡처, 내보내기, 앱 설정과 업데이트를 확인합니다.">
+  <title>출력과 설정 · HAUS Player</title>
+  <link rel="alternate" hreflang="ko" href="guide-output.html">
+  <link rel="alternate" hreflang="en" href="guide-output-en.html">
+  <link rel="icon" href="assets/haus-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script src="language.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 이동</a>
+  <!-- Generated header: scripts/sync-doc-layout.ps1 -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="HAUS Player · 문서">
+        <img src="assets/haus-wordmark.svg" width="404" height="63" alt="HAUS Player">
+      </a>
+      <nav class="site-links" aria-label="사이트 메뉴">
+        <a href="./" aria-current="page">문서</a>
+        <a href="download.html">다운로드</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+      <details class="languages">
+        <summary aria-label="언어 선택" title="언어 선택">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <ellipse cx="12" cy="12" rx="4" ry="9"/>
+            <path d="M3 12h18"/>
+          </svg>
+          <svg class="language-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.25 3.5 3.5 3.5-3.5"/></svg>
+        </summary>
+        <ul class="language-options" aria-label="언어 선택">
+          <li><a lang="ko" hreflang="ko" href="guide-output.html?v=10" aria-current="true"><span>한국어</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
+          <li><a lang="en" hreflang="en" href="guide-output-en.html?v=10"><span>English</span></a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+  <main id="content" class="wrap layout guide-layout">
+    <div class="intro">
+      <p class="context"><a href="./">HAUS Player 사용 가이드</a></p>
+      <h1>출력과 설정</h1>
+      <p class="intro-copy">번인과 프레임 캡처, 내보내기, 앱 설정과 업데이트를 확인합니다.</p>
+    </div>
+    <aside class="contents guide-contents">
+      <nav aria-label="문서 목차">
+        <p>문서 목차</p>
+        <ul>
+        <li><a href="./">빠른 시작</a></li>
+        <li><a href="guide-viewer.html">뷰어 도구</a></li>
+        <li><a href="guide-playback.html">재생과 A/B 비교</a></li>
+        <li><a href="guide-color.html">색 관리와 스코프</a></li>
+        <li><a href="guide-output.html" aria-current="page">출력과 설정</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="이 페이지에서">
+        <p>이 페이지에서</p>
+        <ul>
+        <li><a href="#burn-in">번인</a></li>
+        <li><a href="#capture">현재 프레임 캡처</a></li>
+        <li><a href="#export">타임라인 내보내기</a></li>
+        <li><a href="#settings">앱 설정</a></li>
+        <li><a href="#support">도움말과 업데이트</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <article>
+      <section id="burn-in" aria-labelledby="burn-in-title">
+        <h2 id="burn-in-title">번인</h2>
+        <figure class="native-example" data-guide-example="burn-in">
+          <img src="assets/guide/burn-in.svg" width="720" height="183" alt="HAUS Player에서 보는 번인" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>오버레이 켜기</dt>
+            <dd>인스펙터의 TOOLBOX에서 Show Burn-In Data를 켭니다. 리뷰에 필요한 업체·프로젝트·날짜·버전과 프레임 정보가 영상 위에 표시됩니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>필드 설정</dt>
+            <dd>Settings → Viewer의 번인 항목에서 표시 필드, 날짜, 버전, 프레임 카운터와 배경을 지정합니다. 캡처나 내보내기 전 뷰어에서 위치와 표시 내용을 확인합니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="capture" aria-labelledby="capture-title">
+        <h2 id="capture-title">현재 프레임 캡처</h2>
+        <figure class="native-example" data-guide-example="capture">
+          <img src="assets/guide/capture.svg" width="720" height="145" alt="HAUS Player에서 보는 현재 프레임 캡처" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>클립보드와 PNG</dt>
+            <dd>TOOLBOX → FRAME OUTPUT → CAPTURE CURRENT FRAME…에서 COPY로 클립보드에 복사하거나 SAVE...로 PNG 파일을 저장합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>캡처 범위</dt>
+            <dd>현재 비교와 표시 설정으로 프레임을 만듭니다. 이미지 경계 기준으로 출력하므로 뷰어에서 확대·이동해도 캡처 범위는 그대로입니다. 켜진 가이드와 번인을 함께 확인할 수 있습니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="export" aria-labelledby="export-title">
+        <h2 id="export-title">타임라인 내보내기</h2>
+        <figure class="native-example" data-guide-example="export">
+          <img src="assets/guide/export.svg" width="720" height="396" alt="HAUS Player에서 보는 타임라인 내보내기" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>형식과 범위</dt>
+            <dd>File → Export Current View… 또는 TOOLBOX의 TIMELINE EXPORT를 엽니다. MP4 동영상이나 PNG·JPEG 시퀀스, 출력 경로, 프레임 범위와 해상도를 선택합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>동영상과 오디오</dt>
+            <dd>동영상 설정에서 제공되는 MP4 프리셋을 선택하고 필요하면 오디오를 포함합니다. 100%·50% 크기 및 지정 In/Out을 확인한 뒤 실행합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>진행 상태</dt>
+            <dd>내보내는 동안 진행률을 확인할 수 있으며 필요하면 취소할 수 있습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>시퀀스와 리뷰 오버레이</dt>
+            <dd>Image Sequence에서 PNG 또는 JPEG를 선택하고 파일 패턴을 확인합니다. 내보내기는 표시 색, A/B 비교, 가이드, ROI, 번인을 반영합니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="settings" aria-labelledby="settings-title">
+        <h2 id="settings-title">앱 설정</h2>
+        <figure class="native-example" data-guide-example="settings">
+          <img src="assets/guide/settings.svg" width="720" height="286" alt="HAUS Player에서 보는 앱 설정" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>Appearance와 Viewer</dt>
+            <dd>Appearance에서 UI 배율과 뷰어 배경을 조정합니다. Viewer에서 뷰어 도구의 기본 상태와 번인 필드를 설정합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>Color management와 Playback</dt>
+            <dd>OCIO 구성과 색 관리 기본값을 지정합니다. Playback에서는 A/B가 공유하는 캐시 메모리 예산과 재생 반응성 정책을 조절합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>Diagnostics와 Default apps</dt>
+            <dd>Diagnostics에서 빈 뷰어에 진단용 EXR 패턴을 띄울 수 있습니다. Windows의 Default apps는 시스템 기본 앱 설정을 엽니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="support" aria-labelledby="support-title">
+        <h2 id="support-title">도움말과 업데이트</h2>
+        <figure class="native-example" data-guide-example="support">
+          <img src="assets/guide/support.svg" width="720" height="151" alt="HAUS Player에서 보는 도움말과 업데이트" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>업데이트</dt>
+            <dd>Settings → Updates에서 업데이트를 확인하고 릴리스 노트를 엽니다. 지원되는 Windows 설치 버전은 업데이트를 앱에서 적용할 수 있습니다. 포터블 버전은 다운로드 페이지에서 새 파일을 받습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>진단 정보</dt>
+            <dd>Help → Copy Diagnostics로 환경과 재생 관련 진단을 복사합니다. Settings → About에서 앱 버전과 구성 요소 정보를 확인할 수 있습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>Document</dt>
+            <dd>Help → Document에서 이 가이드를 엽니다. 웹사이트 상단의 지구본에서 한국어와 영어를 전환하고 Download에서 설치 파일을 받습니다.</dd>
+          </div>
+        </dl>
+      </section>
+      <nav class="chapter-pagination" aria-label="이전·다음 문서">
+        <a href="guide-color.html" rel="prev">색 관리와 스코프</a>
+      </nav>
+    </article>
+  </main>
+  <!-- Generated footer: scripts/sync-doc-layout.ps1 -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="footer-brand" href="./">HAUS Player</a>
+      <nav class="footer-links" aria-label="푸터 메뉴">
+        <a href="./" aria-current="page">문서</a>
+        <a href="download.html">다운로드</a>
+        <a href="sitemap.html">사이트맵</a>
+        <a href="https://github.com/HEIMLICH-INTERACTIVE/HMLH-HAUS-Player">GitHub<span class="external-mark" aria-hidden="true"> ↗</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
