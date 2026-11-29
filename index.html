@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HAUS Player의 뷰어 툴바, 픽셀 분석과 프레임 가이드 사용법">
-  <title>뷰어 사용 가이드 · HAUS Player</title>
+  <meta name="description" content="HAUS Player의 재생, A/B 비교, 색 관리, 스코프, 번인과 내보내기 사용법">
+  <title>HAUS Player 사용 가이드 · HAUS Player</title>
   <link rel="alternate" hreflang="ko" href="./">
   <link rel="alternate" hreflang="en" href="en.html">
   <link rel="icon" href="assets/haus-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
   <script src="language.js?v=2" defer></script>
 </head>
 <body>
@@ -36,8 +36,8 @@
           <svg class="language-chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 4.25 3.5 3.5 3.5-3.5"/></svg>
         </summary>
         <ul class="language-options" aria-label="언어 선택">
-          <li><a lang="ko" hreflang="ko" href="./?v=8" aria-current="true"><span>한국어</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
-          <li><a lang="en" hreflang="en" href="en.html?v=8"><span>English</span></a></li>
+          <li><a lang="ko" hreflang="ko" href="./?v=9" aria-current="true"><span>한국어</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg></a></li>
+          <li><a lang="en" hreflang="en" href="en.html?v=9"><span>English</span></a></li>
         </ul>
       </details>
     </div>
@@ -45,8 +45,8 @@
   <main id="content" class="wrap layout">
     <div class="intro">
       <p class="context">사용 설명서</p>
-      <h1>뷰어 사용 가이드</h1>
-      <p class="intro-copy">이미지와 영상의 배율을 맞추고, 픽셀을 검사하고, 프레임 가이드를 사용하는 방법을 알아보세요.</p>
+      <h1>HAUS Player 사용 가이드</h1>
+      <p class="intro-copy">미디어를 열고, 타임라인을 탐색하고, A/B 비교와 색 분석을 거쳐 리뷰용 파일로 내보내는 방법을 알아보세요.</p>
     </div>
     <nav class="contents" aria-label="이 페이지에서">
       <p>이 페이지에서</p>
@@ -56,6 +56,21 @@
         <li><a href="#layers">픽셀과 레이어</a></li>
         <li><a href="#guides">프레임 가이드</a></li>
         <li><a href="#analysis">분석과 표시</a></li>
+    <!-- guide:toc -->
+        <li><a href="#media">미디어 열기</a></li>
+        <li><a href="#playback">재생 컨트롤</a></li>
+        <li><a href="#timeline">타임라인과 In/Out</a></li>
+        <li><a href="#compare">A/B 비교</a></li>
+        <li><a href="#inspector">인스펙터와 소스</a></li>
+        <li><a href="#color">OCIO 색 관리</a></li>
+        <li><a href="#display">채널과 화면 조정</a></li>
+        <li><a href="#scopes">비디오 스코프</a></li>
+        <li><a href="#burn-in">번인</a></li>
+        <li><a href="#capture">현재 프레임 캡처</a></li>
+        <li><a href="#export">타임라인 내보내기</a></li>
+        <li><a href="#settings">앱 설정</a></li>
+        <li><a href="#support">도움말과 업데이트</a></li>
+    <!-- /guide:toc -->
       </ul>
     </nav>
     <article>
@@ -93,6 +108,9 @@
 
       <section id="start" aria-labelledby="start-title">
         <h2 id="start-title">빠른 시작</h2>
+        <figure class="native-example" data-guide-example="start">
+          <img src="assets/guide/start.svg" width="720" height="152" alt="HAUS Player에서 보는 빠른 시작" loading="lazy" decoding="async">
+        </figure>
         <ol class="steps">
           <li>뷰어의 <strong>A</strong> 슬롯에 이미지, 시퀀스 또는 영상을 엽니다.</li>
           <li><kbd>H</kbd>를 눌러 화면에 맞추거나 <kbd>1</kbd>을 눌러 원본 픽셀 크기로 봅니다.</li>
@@ -102,6 +120,9 @@
 
       <section id="view" aria-labelledby="view-title">
         <h2 id="view-title">보기 배율</h2>
+        <figure class="native-example" data-guide-example="view">
+          <img src="assets/guide/view.svg" width="720" height="82" alt="HAUS Player에서 보는 보기 배율" loading="lazy" decoding="async">
+        </figure>
         <dl>
           <div class="tool" id="tool-fit">
             <dt><img src="assets/icons/fit.svg" alt="" width="22" height="22"><span lang="en">Fit <kbd>H</kbd></span></dt>
@@ -120,6 +141,9 @@
 
       <section id="layers" aria-labelledby="layers-title">
         <h2 id="layers-title">픽셀과 레이어</h2>
+        <figure class="native-example" data-guide-example="layers">
+          <img src="assets/guide/layers.svg" width="720" height="167" alt="HAUS Player에서 보는 픽셀과 레이어" loading="lazy" decoding="async">
+        </figure>
         <dl>
           <div class="tool" id="tool-checker">
             <dt><img src="assets/icons/checker.svg" alt="" width="22" height="22"><span lang="en">Checkerboard transparency</span></dt>
@@ -138,6 +162,9 @@
 
       <section id="guides" aria-labelledby="guides-title">
         <h2 id="guides-title">프레임 가이드</h2>
+        <figure class="native-example" data-guide-example="guides">
+          <img src="assets/guide/guides.svg" width="720" height="174" alt="HAUS Player에서 보는 프레임 가이드" loading="lazy" decoding="async">
+        </figure>
         <dl>
           <div class="tool" id="tool-image-boundary">
             <dt><img src="assets/icons/image-boundary.svg" alt="" width="22" height="22"><span lang="en">Image boundary</span></dt>
@@ -164,6 +191,9 @@
 
       <section id="analysis" aria-labelledby="analysis-title">
         <h2 id="analysis-title">분석과 표시</h2>
+        <figure class="native-example" data-guide-example="analysis">
+          <img src="assets/guide/analysis.svg" width="720" height="119" alt="HAUS Player에서 보는 분석과 표시" loading="lazy" decoding="async">
+        </figure>
         <dl>
           <div class="tool" id="tool-pixel-picker">
             <dt><img src="assets/icons/pixel-picker.svg" alt="" width="22" height="22"><span lang="en">Pixel analysis</span></dt>
@@ -183,6 +213,304 @@
           </div>
         </dl>
       </section>
+    <!-- guide:content -->
+      <section id="media" aria-labelledby="media-title">
+        <h2 id="media-title">미디어 열기</h2>
+        <figure class="native-example" data-guide-example="media">
+          <img src="assets/guide/media.svg" width="720" height="185" alt="HAUS Player에서 보는 미디어 열기" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>가져오기</dt>
+            <dd>File → Import Input A… 또는 B…를 이용하거나 파일을 뷰어로 끌어옵니다. A를 먼저 열고, B에 비교할 소스를 추가합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>지원 미디어</dt>
+            <dd>동영상, 오디오, 스틸, 이미지 시퀀스, OpenEXR, 로컬 파일을 참조하는 OTIO 타임라인을 열 수 있습니다. 시퀀스의 프레임 파일을 선택하면 같은 시퀀스로 인식합니다. 코덱과 플랫폼에 따라 지원 범위가 달라집니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>폴더 소스</dt>
+            <dd>인스펙터 하단 FOLDER SOURCES에서 폴더와 소스를 찾고 LOAD INTO A 또는 LOAD INTO B를 누릅니다. 경로 이동, 새로고침, 목록 페이지 이동을 지원합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>소스 정리</dt>
+            <dd>File에서 Clear Input A/B 또는 Clear All Inputs를 선택합니다. Swap A / B 또는 <kbd>Enter</kbd>로 두 입력을 교체합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>열기와 닫기 단축키</dt>
+            <dd>Windows에서는 <kbd>Ctrl</kbd>+<kbd>O</kbd>로 A를 열고 <kbd>Ctrl</kbd>+<kbd>W</kbd>로 입력을 모두 비웁니다. macOS에서는 같은 키에 <kbd>⌘</kbd>를 사용합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>OpenEXR 패스</dt>
+            <dd>멀티파트 EXR은 레이어 선택기에서 렌더 패스를 바꿀 수 있습니다. Layer Contact Sheet에서 현재 프레임의 여러 패스를 한 번에 확인합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>Cryptomatte</dt>
+            <dd>렌더러가 만든 컬러 미리 보기나 번호가 붙은 ID·커버리지 레이어를 확인합니다. 오브젝트 이름으로 매트를 추출하는 기능은 지원하지 않습니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="playback" aria-labelledby="playback-title">
+        <h2 id="playback-title">재생 컨트롤</h2>
+        <figure class="native-example" data-guide-example="playback">
+          <img src="assets/guide/playback.svg" width="720" height="59" alt="HAUS Player에서 보는 재생 컨트롤" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>재생 방향</dt>
+            <dd><kbd>Space</kbd>로 재생과 일시정지를 전환합니다. <kbd>J</kbd>는 역재생, <kbd>K</kbd>는 일시정지, <kbd>L</kbd>은 순재생입니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>프레임 이동</dt>
+            <dd><kbd>Home</kbd>·<kbd>End</kbd>로 처음과 마지막, <kbd>←</kbd>·<kbd>→</kbd>로 이전과 다음 프레임으로 이동합니다. 이송 버튼 옆에서 다중 프레임 이동 간격을 지정합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>속도와 반복</dt>
+            <dd>하단 FPS 값을 바꿔 재생 속도를 정합니다. Loop는 반복, Once는 한 번, Ping은 양방향 반복입니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>프레임 직접 입력</dt>
+            <dd>하단 F 또는 TC에서 프레임·타임코드 표시를 선택하고 재생 버튼 사이의 값에 이동할 위치를 입력합니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="timeline" aria-labelledby="timeline-title">
+        <h2 id="timeline-title">타임라인과 In/Out</h2>
+        <figure class="native-example" data-guide-example="timeline">
+          <img src="assets/guide/timeline.svg" width="720" height="121" alt="HAUS Player에서 보는 타임라인과 In/Out" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>탐색과 범위</dt>
+            <dd>눈금에서 클릭하거나 재생 헤드를 드래그합니다. Global·Input·In/Out으로 전체 범위, 현재 입력 범위, 지정 구간 중 하나를 선택합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>In/Out 지정</dt>
+            <dd>현재 위치에서 <kbd>I</kbd>와 <kbd>O</kbd>를 누르거나 양쪽 괄호 버튼을 사용합니다. 청록색 In과 주황색 Out 마커를 가리키면 드래그 커서가 나타납니다. 마커를 좌우로 끌어 경계를 바꿉니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>레이어 범위</dt>
+            <dd>TL 토글로 A/B 소스 스트립을 확인합니다. 스트립은 각 입력이 전체 타임라인에서 차지하는 범위를 보여줍니다. SRC에서 시작 프레임을 바꿔 두 소스를 맞출 수 있습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>캐시 표시</dt>
+            <dd>파란 구간은 캐시된 프레임을 보여줍니다. 메모리 예산과 재생 상태는 Settings → Playback 및 인스펙터 INFO에서 확인합니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="compare" aria-labelledby="compare-title">
+        <h2 id="compare-title">A/B 비교</h2>
+        <figure class="native-example" data-guide-example="compare">
+          <img src="assets/guide/compare.svg" width="720" height="193" alt="HAUS Player에서 보는 A/B 비교" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>비교 방식</dt>
+            <dd>가운데 비교 표시를 켜거나 <kbd>W</kbd>를 누릅니다. wipe, over, difference, horizontal, vertical, tile을 선택할 수 있습니다. SRC에서는 A 또는 B만 따로 표시할 수 있습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>Wipe와 Overlay</dt>
+            <dd>Wipe 경계를 뷰어에서 움직이거나 Wipe X, Y, Angle을 조절합니다. Overlay에서는 Mix로 두 이미지의 합성 비율을 바꿉니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>분할과 차이</dt>
+            <dd>Difference로 픽셀 차이를 살피고 Horizontal·Vertical·Tile로 나란히 비교합니다. 서로 다른 해상도는 Match Source Sizes로 맞출 수 있습니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="inspector" aria-labelledby="inspector-title">
+        <h2 id="inspector-title">인스펙터와 소스</h2>
+        <figure class="native-example" data-guide-example="inspector">
+          <img src="assets/guide/inspector.svg" width="720" height="228" alt="HAUS Player에서 보는 인스펙터와 소스" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>INFO</dt>
+            <dd>현재 출력, 경로, 해상도, 채널, 코덱, 프레임 레이트·범위와 재생 상태를 확인합니다. COPY SOURCE PATH로 경로를 복사합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>SRC</dt>
+            <dd>A와 B를 선택하고 경로와 입력·타임라인 범위를 확인합니다. TIMELINE START로 시작 위치를 지정하고 RESET으로 되돌립니다. 같은 패널에서 가져오기·교체, 비우기, A/B 교환을 할 수 있습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>COLOR와 TOOLBOX</dt>
+            <dd>COLOR에서 색 처리와 화면 조정을 확인합니다. TOOLBOX에는 번인, 프레임 캡처, 타임라인 내보내기와 자주 쓰는 도구가 있습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>픽셀 소스</dt>
+            <dd>EXR에서 선택 가능한 RGB·알파 소스와 Cryptomatte 보기가 있는 경우 SRC의 소스 조정에서 전환합니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="color" aria-labelledby="color-title">
+        <h2 id="color-title">OCIO 색 관리</h2>
+        <figure class="native-example" data-guide-example="color">
+          <img src="assets/guide/color.svg" width="720" height="159" alt="HAUS Player에서 보는 OCIO 색 관리" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>IN과 IP</dt>
+            <dd>IN은 원본의 색 공간을 지정하고 IP는 뷰어 출력 변환을 적용합니다. 색 관리가 켜져 있으면 IN → ACEScg → IP 순서로 처리합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>자동·수동 선택</dt>
+            <dd>소스 메타데이터나 기본값을 이용하거나 입력 색 공간을 직접 선택합니다. IP를 Auto로 두거나 구성에 포함된 출력 변환을 선택합니다. Settings → Color management에서 OCIO 구성을 관리합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>변환 끄기</dt>
+            <dd>COLOR에서 색 관리 엔진을 Off로 전환하면 IN과 IP를 우회합니다. 입력과 출력 선택을 확인한 뒤 비교하거나 내보냅니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="display" aria-labelledby="display-title">
+        <h2 id="display-title">채널과 화면 조정</h2>
+        <figure class="native-example" data-guide-example="display">
+          <img src="assets/guide/display.svg" width="720" height="96" alt="HAUS Player에서 보는 채널과 화면 조정" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>채널 선택</dt>
+            <dd>Viewer 메뉴에서 RGB <kbd>C</kbd>, Red <kbd>R</kbd>, Green <kbd>G</kbd>, Blue <kbd>B</kbd>, Alpha <kbd>A</kbd>, Luminance <kbd>Y</kbd>를 선택합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>표시 조정</dt>
+            <dd>SHIFT, 조리개 값, Y, S로 오프셋·게인·감마·채도를 조절합니다. COLOR에서 입력별 값, Negative, Adapt Range와 Reset을 확인합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>픽셀 범위와 확대</dt>
+            <dd>Viewer → Adapt to Full Pixel Range 또는 <kbd>Shift</kbd>+<kbd>R</kbd>로 픽셀 범위를 맞춥니다. 뷰어의 배율과 픽셀 비율 메뉴에서 크기를 선택할 수 있습니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="scopes" aria-labelledby="scopes-title">
+        <h2 id="scopes-title">비디오 스코프</h2>
+        <figure class="native-example" data-guide-example="scopes">
+          <img src="assets/guide/scopes.svg" width="720" height="221" alt="HAUS Player에서 보는 비디오 스코프" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>네 가지 스코프</dt>
+            <dd>Scopes 또는 <kbd>F6</kbd>을 누릅니다. Luma Waveform은 밝기, RGB Parade는 채널별 레벨, Vectorscope는 색상과 채도, RGB Histogram은 값의 분포를 보여줍니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>측정 설정</dt>
+            <dd>Rec.709 또는 Rec.2020, 0–100% 또는 확장 레인지를 선택합니다. Freeze로 현재 분석을 고정하고 스코프별 통계를 확인합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>배치</dt>
+            <dd>자동, 2 × 2, 가로 4개, 세로 4개 또는 Float를 선택합니다. 그립을 끌어 뷰어 가장자리에 배치하거나 분리합니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="burn-in" aria-labelledby="burn-in-title">
+        <h2 id="burn-in-title">번인</h2>
+        <figure class="native-example" data-guide-example="burn-in">
+          <img src="assets/guide/burn-in.svg" width="720" height="183" alt="HAUS Player에서 보는 번인" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>오버레이 켜기</dt>
+            <dd>인스펙터의 TOOLBOX에서 Show Burn-In Data를 켭니다. 리뷰에 필요한 업체·프로젝트·날짜·버전과 프레임 정보가 영상 위에 표시됩니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>필드 설정</dt>
+            <dd>Settings → Viewer의 번인 항목에서 표시 필드, 날짜, 버전, 프레임 카운터와 배경을 지정합니다. 캡처나 내보내기 전 뷰어에서 위치와 표시 내용을 확인합니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="capture" aria-labelledby="capture-title">
+        <h2 id="capture-title">현재 프레임 캡처</h2>
+        <figure class="native-example" data-guide-example="capture">
+          <img src="assets/guide/capture.svg" width="720" height="145" alt="HAUS Player에서 보는 현재 프레임 캡처" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>클립보드와 PNG</dt>
+            <dd>TOOLBOX → FRAME OUTPUT → CAPTURE CURRENT FRAME…에서 COPY로 클립보드에 복사하거나 SAVE...로 PNG 파일을 저장합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>캡처 범위</dt>
+            <dd>현재 비교와 표시 설정으로 프레임을 만듭니다. 이미지 경계 기준으로 출력하므로 뷰어에서 확대·이동해도 캡처 범위는 그대로입니다. 켜진 가이드와 번인을 함께 확인할 수 있습니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="export" aria-labelledby="export-title">
+        <h2 id="export-title">타임라인 내보내기</h2>
+        <figure class="native-example" data-guide-example="export">
+          <img src="assets/guide/export.svg" width="720" height="396" alt="HAUS Player에서 보는 타임라인 내보내기" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>형식과 범위</dt>
+            <dd>File → Export Current View… 또는 TOOLBOX의 TIMELINE EXPORT를 엽니다. MP4 동영상이나 PNG·JPEG 시퀀스, 출력 경로, 프레임 범위와 해상도를 선택합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>동영상과 오디오</dt>
+            <dd>동영상 설정에서 제공되는 MP4 프리셋을 선택하고 필요하면 오디오를 포함합니다. 100%·50% 크기 및 지정 In/Out을 확인한 뒤 실행합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>진행 상태</dt>
+            <dd>내보내는 동안 진행률을 확인할 수 있으며 필요하면 취소할 수 있습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>시퀀스와 리뷰 오버레이</dt>
+            <dd>Image Sequence에서 PNG 또는 JPEG를 선택하고 파일 패턴을 확인합니다. 내보내기는 표시 색, A/B 비교, 가이드, ROI, 번인을 반영합니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="settings" aria-labelledby="settings-title">
+        <h2 id="settings-title">앱 설정</h2>
+        <figure class="native-example" data-guide-example="settings">
+          <img src="assets/guide/settings.svg" width="720" height="286" alt="HAUS Player에서 보는 앱 설정" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>Appearance와 Viewer</dt>
+            <dd>Appearance에서 UI 배율과 뷰어 배경을 조정합니다. Viewer에서 뷰어 도구의 기본 상태와 번인 필드를 설정합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>Color management와 Playback</dt>
+            <dd>OCIO 구성과 색 관리 기본값을 지정합니다. Playback에서는 A/B가 공유하는 캐시 메모리 예산과 재생 반응성 정책을 조절합니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>Diagnostics와 Default apps</dt>
+            <dd>Diagnostics에서 빈 뷰어에 진단용 EXR 패턴을 띄울 수 있습니다. Windows의 Default apps는 시스템 기본 앱 설정을 엽니다.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="support" aria-labelledby="support-title">
+        <h2 id="support-title">도움말과 업데이트</h2>
+        <figure class="native-example" data-guide-example="support">
+          <img src="assets/guide/support.svg" width="720" height="151" alt="HAUS Player에서 보는 도움말과 업데이트" loading="lazy" decoding="async">
+        </figure>
+        <dl class="feature-details">
+          <div class="tool">
+            <dt>업데이트</dt>
+            <dd>Settings → Updates에서 업데이트를 확인하고 릴리스 노트를 엽니다. 지원되는 Windows 설치 버전은 업데이트를 앱에서 적용할 수 있습니다. 포터블 버전은 다운로드 페이지에서 새 파일을 받습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>진단 정보</dt>
+            <dd>Help → Copy Diagnostics로 환경과 재생 관련 진단을 복사합니다. Settings → About에서 앱 버전과 구성 요소 정보를 확인할 수 있습니다.</dd>
+          </div>
+          <div class="tool">
+            <dt>Document</dt>
+            <dd>Help → Document에서 이 가이드를 엽니다. 웹사이트 상단의 지구본에서 한국어와 영어를 전환하고 Download에서 설치 파일을 받습니다.</dd>
+          </div>
+        </dl>
+      </section>
+    <!-- /guide:content -->
     </article>
   </main>
   <!-- Generated footer: scripts/sync-doc-layout.ps1 -->

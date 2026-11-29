@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 151" width="720" height="151" role="img" font-family="Noto Sans, Segoe UI, sans-serif">
+<title>Help and updates</title>
+<rect x="0" y="0" width="720" height="151" rx="0" fill="#17181a"/><rect x="0" y="0" width="720" height="40" rx="0" fill="#222325"/><text x="15" y="26" fill="#dedede" font-size="16" >File</text><text x="73" y="26" fill="#dedede" font-size="16" >Playback</text><text x="167" y="26" fill="#dedede" font-size="16" >Viewer</text><text x="243" y="26" fill="#dedede" font-size="16" >Help</text><rect x="205" y="39" width="242" height="100" rx="5" fill="#1b1c1e"/><text x="220" y="69" fill="#dedede" font-size="16" >Document</text><text x="220" y="109" fill="#dedede" font-size="16" >Copy Diagnostics</text>
+</svg>
