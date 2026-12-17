@@ -6,17 +6,12 @@ HEIMLICH TECHNIK.
 ## Downloads
 
 Download HAUS Player only from this repository's
-[Releases](https://github.com/HEIMLICH-TECHNIK/HMLH-HAUS-Player/releases)
+[Releases](https://github.com/HEIMLICH-INTERACTIVE/HAUS-Player/releases)
 page. Installed builds use the release assets published here for Velopack
 automatic updates.
 
-## Repository scope
+## License
 
-This public repository contains official compiled release assets and release
-information only. HAUS Player source code is maintained in a separate private
-repository and is not published here.
-
-HAUS Player is proprietary software. Modification, reverse engineering,
-redistribution, resale, sublicensing, and commercial hosting are prohibited
-except where expressly permitted in writing by HEIMLICH TECHNIK. See
-[LICENSE](./LICENSE) for the complete terms.
+Original HAUS Player code is available under the [Apache License 2.0](LICENSE).
+See [NOTICE](NOTICE) for scope. This checkout contains distribution metadata.
+Each release carries its own terms, including those of third-party components.
